@@ -1,0 +1,19 @@
+package-lock.json
+  s_55403984b593eb::t_5de7ab23c12e8c 1-6219
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.5",
+  "base_commit_sha": "797a7b981e1f01f91a3591274ba5448031f892ec",
+  "prompts": {},
+  "sessions": {
+    "s_55403984b593eb": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "67a8b9c8-cfc3-466d-8b08-f64c4f90921e",
+        "model": "grok-4.5"
+      },
+      "human_author": "yipeng-git <63670789+yipeng-git@users.noreply.github.com>"
+    }
+  }
+}
